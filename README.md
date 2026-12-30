@@ -54,7 +54,7 @@ Windows 下若未配置全局 `flutter` 命令，可用 `D:\flutter\bin\flutter.
 - 首次构建时 Gradle 自动向 Android SDK 安装了 Platform 36 与 CMake 3.22.1。
 - 当前工作目录不是 git 仓库，未执行 git init / commit。
 
-## 接口契约（需求 Q-01 未提供，以下为假设契约）
+## 接口契约
 
 统一响应包裹：`{ "code": 0, "message": "ok", "data": ... }`，`code != 0` 为业务错误。所有请求先经 `POST /auth/token` 获取匿名设备令牌并注入 `Authorization: Bearer <token>`。
 
